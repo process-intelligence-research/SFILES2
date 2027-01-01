@@ -14,6 +14,8 @@ The repository provides tools for:
 
 ### Citation
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.6901931.svg)](https://doi.org/10.5281/zenodo.6901931)
+
 If you use SFILES 2.0 in your work, please cite:
 
 ```
@@ -28,6 +30,8 @@ If you use SFILES 2.0 in your work, please cite:
   publisher={Springer}
 }
 ```
+
+To cite the software itself, use its Zenodo DOI, which always resolves to the latest archived version: [10.5281/zenodo.6901931](https://doi.org/10.5281/zenodo.6901931).
 
 ## Table of contents
 
